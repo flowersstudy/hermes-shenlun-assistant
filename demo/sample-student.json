@@ -1,0 +1,75 @@
+{
+  "student_name": "张小明",
+  "current_checkpoint": "要点不全不准",
+  "learning_stage": "training",
+  "submissions": [
+    {
+      "loss_point_key": 1,
+      "score": 14,
+      "max_score": 25,
+      "feedback": "问题类要点遗漏了第3段的内容，原因类要点提取正确但归纳不够简洁",
+      "date": "2026-05-15"
+    },
+    {
+      "loss_point_key": 1,
+      "score": 11,
+      "max_score": 20,
+      "feedback": "审题时忽略了'分析原因并提出对策'中的'对策'部分，只写了原因",
+      "date": "2026-05-18"
+    },
+    {
+      "loss_point_key": 4,
+      "score": 16,
+      "max_score": 25,
+      "feedback": "分类逻辑清晰，但把'政策原因'和'经济原因'合并到了一个类别",
+      "date": "2026-05-22"
+    },
+    {
+      "loss_point_key": 2,
+      "score": 18,
+      "max_score": 20,
+      "feedback": "前置词提取基本正确，第2段的总结性信息遗漏",
+      "date": "2026-05-25"
+    }
+  ],
+  "exam_results": [
+    {
+      "exam_name": "阶段测试一：要点提取",
+      "checkpoint": "要点不全不准",
+      "score": 62,
+      "max_score": 100,
+      "date": "2026-05-20"
+    },
+    {
+      "exam_name": "阶段测试二：综合训练",
+      "checkpoint": "要点不全不准",
+      "score": 68,
+      "max_score": 100,
+      "date": "2026-05-28"
+    }
+  ],
+  "learning_path": {
+    "completed": ["diagnose", "theory"],
+    "current": "training",
+    "upcoming": ["exam", "report", "drill"]
+  },
+  "available_courses": [
+    {
+      "name": "《申论找点·作答要素深度剖析》",
+      "type": "theory",
+      "sections": ["作答要素类型综述", "问题类要素识别", "原因类要素识别", "对策类要素识别", "综合练习"]
+    },
+    {
+      "name": "《要点提取实战训练（基础）》",
+      "type": "practice",
+      "questions": 20,
+      "difficulty": "basic"
+    },
+    {
+      "name": "《要点提取实战训练（进阶）》",
+      "type": "practice",
+      "questions": 15,
+      "difficulty": "advanced"
+    }
+  ]
+}

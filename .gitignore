@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Demo outputs (keep example, ignore actual runs)
+demo/output/*.json
+demo/output/*_raw.txt
+!demo/output/example-diagnosis.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Output files from actual runs
+*.log
